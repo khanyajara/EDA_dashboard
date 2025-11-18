@@ -1,0 +1,11 @@
+import pandas as pd 
+import seaborn as sns
+import matplotlib.pyplot as plt 
+from util.preprocessing import load_nsl_kdd, clean_dataset
+
+train_path= "../data/KDDTrain+.txt
+
+df = load_nsl_kdd(train_path)
+df = clean_dataset(df)
+
+df.head
